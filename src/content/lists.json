@@ -1,0 +1,214 @@
+{
+  "institutions": [
+    "Central government departments",
+    "State government departments",
+    "Public sector undertakings",
+    "Municipal corporations",
+    "Government authorities",
+    "Smart city SPVs",
+    "Educational institutions",
+    "Public healthcare organisations",
+    "Police and public safety organisations",
+    "Transportation authorities",
+    "Energy and utility organisations"
+  ],
+  "models": [
+    "Government tenders",
+    "Turnkey projects",
+    "EPC",
+    "Design-build",
+    "System integration",
+    "Supply, installation, testing and commissioning",
+    "Annual maintenance contracts",
+    "Operations and maintenance",
+    "Managed services",
+    "PPP",
+    "BOT",
+    "BOOT",
+    "BOO",
+    "DBFOT",
+    "Consortium arrangements",
+    "Joint ventures",
+    "Special purpose vehicles"
+  ],
+  "solutions": [
+    "Government IT infrastructure",
+    "ICT modernisation",
+    "E-governance",
+    "Digital public services",
+    "State-wide area networks",
+    "Government data centres",
+    "Smart cities",
+    "Public safety systems",
+    "CCTV and surveillance",
+    "Command and control centres",
+    "Secure communication networks",
+    "Government cybersecurity",
+    "Data intelligence platforms",
+    "GIS and geospatial systems"
+  ],
+  "partners": [
+    "OEM authorisation",
+    "Dealership",
+    "Distribution",
+    "Technology alliances",
+    "System integration",
+    "Implementation partnerships",
+    "Consortium participation",
+    "Joint ventures",
+    "Research collaboration",
+    "Project-specific partnerships"
+  ],
+  "research": [
+    "Generative AI",
+    "Autonomous systems",
+    "Robotics",
+    "High-performance computing",
+    "Quantum computing",
+    "Semiconductor technologies",
+    "Blockchain",
+    "Distributed systems",
+    "Industrial automation",
+    "UAV and drone technologies",
+    "Intelligent energy systems"
+  ],
+  "values": [
+    "Engineering Excellence",
+    "Integrity",
+    "Innovation",
+    "Accountability",
+    "Collaboration",
+    "Security",
+    "Responsible Technology"
+  ],
+  "categories": [
+    "Intelligence & AI",
+    "Digital Infrastructure",
+    "Government Technology",
+    "Cybersecurity",
+    "Engineering",
+    "Emerging Technologies",
+    "Corporate Announcements"
+  ],
+  "sectors": [
+    "Government & Public Sector",
+    "Defence & Public Safety",
+    "Banking & Financial Services",
+    "Transportation & Railways",
+    "Energy & Utilities",
+    "Healthcare",
+    "Education & Skill Development",
+    "Telecommunications",
+    "Manufacturing & Industrial",
+    "Smart Cities",
+    "Enterprise Infrastructure",
+    "Mining & Heavy Industries"
+  ],
+  "pillars": [
+    {
+      "name": "Infrastructure",
+      "areas": [
+        "Data centres",
+        "Cloud infrastructure",
+        "Enterprise networking",
+        "Servers and storage",
+        "Telecom and ICT infrastructure",
+        "Critical infrastructure technology"
+      ],
+      "caps": [0, 1, 7],
+      "image": "compute"
+    },
+    {
+      "name": "Intelligence",
+      "areas": [
+        "Artificial intelligence",
+        "Machine learning",
+        "Data analytics",
+        "GIS and geospatial intelligence",
+        "Computer vision",
+        "Intelligent automation"
+      ],
+      "caps": [3, 6, 5],
+      "image": "silicon"
+    },
+    {
+      "name": "Integration",
+      "areas": [
+        "Enterprise system integration",
+        "Government IT infrastructure",
+        "E-governance",
+        "Cybersecurity",
+        "ERP and enterprise applications",
+        "Managed technology services"
+      ],
+      "caps": [1, 2, 4, 5, 10],
+      "image": "control"
+    },
+    {
+      "name": "Innovation",
+      "areas": [
+        "Robotics",
+        "IoT and embedded systems",
+        "Advanced computing",
+        "Semiconductor technologies",
+        "Blockchain",
+        "Smart energy infrastructure"
+      ],
+      "caps": [6, 7, 8, 9],
+      "image": "bridge"
+    }
+  ],
+  "layers": [
+    {
+      "name": "Physical Infrastructure",
+      "areas": [
+        "Data centres",
+        "Networks",
+        "Sensors",
+        "Servers",
+        "Edge devices",
+        "Industrial infrastructure"
+      ]
+    },
+    {
+      "name": "Connectivity",
+      "areas": [
+        "Cloud",
+        "Telecom",
+        "APIs",
+        "Secure networking",
+        "IoT connectivity"
+      ]
+    },
+    {
+      "name": "Data & Intelligence",
+      "areas": [
+        "Data platforms",
+        "Analytics",
+        "Artificial intelligence",
+        "Machine learning",
+        "Geospatial intelligence"
+      ]
+    },
+    {
+      "name": "Applications",
+      "areas": [
+        "Government platforms",
+        "ERP",
+        "Command centres",
+        "Enterprise applications",
+        "Operational dashboards"
+      ]
+    },
+    {
+      "name": "Security & Operations",
+      "areas": [
+        "Cybersecurity",
+        "Monitoring",
+        "Managed services",
+        "Governance",
+        "Lifecycle management"
+      ]
+    }
+  ]
+}
